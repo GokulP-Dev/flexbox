@@ -1,0 +1,98 @@
+body{
+    background-color: #160101;
+    font-family: 'Times New Roman', Times, serif;
+    display: block;
+    justify-content: center;
+    text-align: center;
+    height: 100vh;
+    margin: 0;
+    width: 80%;
+    max-width: 600px;
+     margin-left:auto;
+    margin-right: auto;
+} 
+h1{
+    font-size: 8vw;
+    margin-bottom: 30px;
+    color:#ffff;
+}
+p{
+    color:#ffff;
+    font-size: 1.5rem;
+    line-height: 1.6;
+}
+@media (max-width:768px){
+    body{
+        background-color: aquamarine;
+    }
+   
+}
+ h2{
+        color: white;
+    }
+.demo{
+    margin-top: 40px;
+}
+a{
+    color: white;
+    background:linear-gradient(#4ad423fc,#afdf2bf4);
+    text-decoration: none;
+    display: inline-block;
+    padding: 20px;
+    width: 30%;
+   transition: color .5s ease-in, background-color .5s ease-in, width .5s ease-in ;
+}
+a:hover{
+    color: chocolate;
+    background:linear-gradient(rgb(210, 17, 200),rgb(202, 13, 47));
+    width: 520px;
+}
+h4{
+    color: white;
+    background:linear-gradient(#1b97d1,#25317fd0) ;
+    padding:20px ;
+    border-radius: 20px;
+    opacity: 0.3;
+    transition: opacity 0.8s ease-in-out ;
+
+}
+.demo1{
+    margin-top: 20px;
+    cursor: pointer;
+}
+.demo1:hover h4{
+    opacity: 1;
+}
+ .box { 
+            border:1px solid rgb(224, 243, 84); 
+            width: 100px; 
+            height: 100px; 
+            background-color: orange;    
+            transition: background-color border-radius 2s  ease-in-out;
+            display: flex;
+            justify-content: center;
+            text-align: center;
+            margin-left: 250px;
+           
+            } 
+ 
+            .box:hover { 
+                background-color: red; 
+                border-radius:50%; 
+                width: 100px; 
+                height: 100px; 
+            } 
+            .box1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.5s; 
+}
+
+.box1:hover {
+    
+    transform: scale(1.8) rotate(50deg); 
+}
+.para{
+    text-align: left;
+}
